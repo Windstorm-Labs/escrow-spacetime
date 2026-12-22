@@ -13,7 +13,7 @@
 
 ## Published paper
 
-- **[Windstorm-Institute/escrow-spacetime](https://github.com/Windstorm-Institute/escrow-spacetime)** — paper PDF, article HTML, submission scaffolds
+- **[Windstorm-Institute/escrow-spacetime](https://github.com/Windstorm-Institute/escrow-spacetime)** — paper PDF, submission scaffolds
 - **Website article:** [windstorminstitute.org/articles/escrow-spacetime.html](https://windstorminstitute.org/articles/escrow-spacetime.html)
 - **Zenodo:** [10.5281/zenodo.20126090](https://doi.org/10.5281/zenodo.20126090)
 
