@@ -23,6 +23,7 @@ This repository contains the **canonical reference implementations** of the modu
 
 ```
 experiments/
+├── run_1d_scan.py           Command-line driver for lattice_1d_modular.py.
 ├── lattice_1d_modular.py    Canonical 1+1D lattice; recovers the BW linear
 │                            asymptote with prefactor ≈ 1/30 in the small-d₁
 │                            window. Reproduces §IV.C result 1 of the paper.
@@ -40,7 +41,7 @@ python -m venv .venv && source .venv/bin/activate
 pip install numpy scipy matplotlib torch
 
 # 1+1D — reproduces the 1/30 prefactor in the small-d₁ window
-python experiments/lattice_1d_modular.py    # requires the __main__ single-mass d₁-sweep driver
+python experiments/run_1d_scan.py            # driver for lattice_1d_modular.py, which prints nothing on its own
 
 # 3+1D — reproduces the peaked-then-decay functional form
 python experiments/lattice_3d_modular.py
